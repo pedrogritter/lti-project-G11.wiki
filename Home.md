@@ -39,6 +39,14 @@ Welcome to **Sigma** Wiki, a resource guide for Sigma's developers
 
 * [Simple CRUD App with Django & Vue.js](https://medium.com/quick-code/crud-app-using-vue-js-and-django-516edf4e4217) - How to make a simple CRUD application using Vue.js 2.x and Django 2.0.2. Vue.js is used for building user interfaces and Django, a high level python Development framework that encourages rapid Develpoment.
 
+____________________________________________________________________
+#### Templating
+
+* [Django Templating Official Documentation](https://docs.djangoproject.com/en/2.1/topics/templates/)
+
+* [__Tutorial__ Rendering HTML files using templates](https://www.youtube.com/watch?v=xp_N4JnxHIk)
+____________________________________________________________________
+
 
 ### Vue.js
 * [Vue.js 2.2](https://vuejs.org/) - Progressive Javascript framework
