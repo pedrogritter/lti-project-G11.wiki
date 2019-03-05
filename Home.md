@@ -16,8 +16,44 @@ Welcome to **Sigma** Wiki, a resource guide for Sigma's developers
 * [Documentation](): Sigma documentation- _TODO_
 
 ## Developer docs
-  ### PostgreSQL
+
+[Full Stack Python](https://www.fullstackpython.com/table-of-contents.html) - A collection of everything web related to Python.
+
+### PostgreSQL
 * [Installing Postgres on Linux](https://launchschool.com/blog/how-to-install-postgres-for-linux)
+
+### Django
+
+* [Django 2.1.7](https://www.djangoproject.com/)- Python Web framework used
+
+* [Django 2.x Basic Commands](https://gist.github.com/bradtraversy/0df61e9b306db3d61eb24793b6b7132d)
+
+* [Django Packages](https://djangopackages.org/)- A directory of reusable apps, sites, tools, and more for your Django projects.
+
+*  [Django 1h Crash Course](https://www.youtube.com/watch?v=D6esTdOLXh4&t=1461s) - The framework and its advantages. The MTV (Model-Template-View) design pattern, setup a virtual environment, look at the core Django files and build the app.
+
+* [How To Use PostgreSQL with your Django Application on Ubuntu 14.04](https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-django-application-on-ubuntu-14-04)
+
+* [Simple CRUD App with Django & Vue.js](https://medium.com/quick-code/crud-app-using-vue-js-and-django-516edf4e4217) - How to make a simple CRUD application using Vue.js 2.x and Django 2.0.2. Vue.js is used for building user interfaces and Django, a high level python Development framework that encourages rapid Develpoment.
+
+
+### Vue.js
+* [Vue.js 2.2](https://vuejs.org/) - Progressive Javascript framework
+
+* [Vue.js Cheatsheet](https://vuejs-tips.github.io/cheatsheet/) - Vue.js 2.2 complete API cheatsheet 
+
+* [Vue.js 2.0 in 60 Minutes](https://www.youtube.com/watch?v=z6hQqgvGI4Y&t=106s) - Covers all of the fundamentals of the Vue.js 2.0 JavaScript framework. 
+
+### Bulma
+* [Bulma](https://bulma.io)- Modern CSS Framework
+
+* [Bulma Basic Elements](http://yingyingzhang.com/bulma-cheat-sheet/assets/bulma-cheat-sheet-7-2-2018.pdf) - Most available Bulma classes and modifiers.
+
+* [Bulma CSS Framework Crash Course](https://www.youtube.com/watch?v=IiPQYQT2-wg) - A crash course and resource guide with most of the elements that are available including the navigation, typography, boxes, grid system, forms, tables , etc.
+
+### Heroku
+
+
 
 
 
