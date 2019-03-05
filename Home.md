@@ -17,24 +17,26 @@ Welcome to **Sigma** Wiki, a resource guide for Sigma's developers
 
 ## Developer docs
 
-[Full Stack Python](https://www.fullstackpython.com/table-of-contents.html) - A collection of everything web related to Python.
+[Full Stack Python](https://www.fullstackpython.com/table-of-contents.html) - **A collection of everything web related to Python.**
 
 ### PostgreSQL
 * [Installing Postgres on Linux](https://launchschool.com/blog/how-to-install-postgres-for-linux)
 
 * [Basic commands in Postgres](http://www.postgresqltutorial.com/) - Learn PostgreSQL fast through many practical examples
 
+* [PostgreSQL Python](http://www.postgresqltutorial.com/postgresql-python/)- How to work with PostgreSQL database using Python programming language.
+
+* [How To Use PostgreSQL with your Django Application on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-django-application-on-ubuntu-14-04)
+
 ### Django
 
-* [Django 2.1.7](https://www.djangoproject.com/)- Python Web framework used
+* [Django 2.1.7](https://www.djangoproject.com/)- Python Web framework
 
 * [Django 2.x Basic Commands](https://gist.github.com/bradtraversy/0df61e9b306db3d61eb24793b6b7132d)
 
 * [Django Packages](https://djangopackages.org/)- A directory of reusable apps, sites, tools, and more for your Django projects.
 
 *  [Django 1h Crash Course](https://www.youtube.com/watch?v=D6esTdOLXh4&t=1461s) - The framework and its advantages. The MTV (Model-Template-View) design pattern, setup a virtual environment, look at the core Django files and build the app.
-
-* [How To Use PostgreSQL with your Django Application on Ubuntu 14.04](https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-django-application-on-ubuntu-14-04)
 
 * [Simple CRUD App with Django & Vue.js](https://medium.com/quick-code/crud-app-using-vue-js-and-django-516edf4e4217) - How to make a simple CRUD application using Vue.js 2.x and Django 2.0.2. Vue.js is used for building user interfaces and Django, a high level python Development framework that encourages rapid Develpoment.
 
@@ -54,6 +56,22 @@ Welcome to **Sigma** Wiki, a resource guide for Sigma's developers
 * [Bulma CSS Framework Crash Course](https://www.youtube.com/watch?v=IiPQYQT2-wg) - A crash course and resource guide with most of the elements that are available including the navigation, typography, boxes, grid system, forms, tables , etc.
 
 ### Heroku
+* [Heroku](https://www.heroku.com/) - Cloud Application Platform 
+
+* [Getting Started on Heroku with Python](https://devcenter.heroku.com/articles/getting-started-with-python#define-a-procfile)
+
+* [Configuring Django Apps for Heroku](https://devcenter.heroku.com/articles/django-app-configuration) 
+
+* [Deploying Python and Django Apps on Heroku](https://devcenter.heroku.com/articles/deploying-python)
+
+* [Migrating your Django Project to Heroku](https://realpython.com/migrating-your-django-project-to-heroku) 
+
+* [Running Heroku Apps Locally](https://devcenter.heroku.com/articles/heroku-local) 
+
+* [Managing Multiple Environments(Dev/Production) for an App ](https://devcenter.heroku.com/articles/heroku-local) 
+
+* [**Tutorial** Django 2.1 - Hosting and deploying app on Heroku](https://www.youtube.com/watch?v=MoX36izzEWY)
+
 
 
 
