@@ -4,7 +4,6 @@
 
 Welcome to **Sigma** Wiki, a resource guide for Sigma's developers
 
-* []()
 * [Home](sigma-alfa.herokuapp.com): The offical website for Sigma
 * [FAQ]() - _TODO_
 * [Progress/Roadmap:]() - _TODO_
