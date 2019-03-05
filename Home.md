@@ -22,6 +22,8 @@ Welcome to **Sigma** Wiki, a resource guide for Sigma's developers
 ### PostgreSQL
 * [Installing Postgres on Linux](https://launchschool.com/blog/how-to-install-postgres-for-linux)
 
+* [Basic commands in Postgres](http://www.postgresqltutorial.com/) - Learn PostgreSQL fast through many practical examples
+
 ### Django
 
 * [Django 2.1.7](https://www.djangoproject.com/)- Python Web framework used
