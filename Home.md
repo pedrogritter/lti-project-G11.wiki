@@ -36,7 +36,7 @@ Welcome to **Sigma** Wiki, a resource guide for Sigma's developers
 
 * [Django Packages](https://djangopackages.org/)- A directory of reusable apps, sites, tools, and more for your Django projects.
 
-*  [Django 1h Crash Course](https://www.youtube.com/watch?v=D6esTdOLXh4&t=1461s) - The framework and its advantages. The MTV (Model-Template-View) design pattern, setup a virtual environment, look at the core Django files and build the app.
+*  [**Tutorial** Django 1h Crash Course](https://www.youtube.com/watch?v=D6esTdOLXh4&t=1461s) - The framework and its advantages. The MTV (Model-Template-View) design pattern, setup a virtual environment, look at the core Django files and build the app.
 
 * [Simple CRUD App with Django & Vue.js](https://medium.com/quick-code/crud-app-using-vue-js-and-django-516edf4e4217) - How to make a simple CRUD application using Vue.js 2.x and Django 2.0.2. Vue.js is used for building user interfaces and Django, a high level python Development framework that encourages rapid Develpoment.
 
@@ -46,14 +46,14 @@ Welcome to **Sigma** Wiki, a resource guide for Sigma's developers
 
 * [Vue.js Cheatsheet](https://vuejs-tips.github.io/cheatsheet/) - Vue.js 2.2 complete API cheatsheet 
 
-* [Vue.js 2.0 in 60 Minutes](https://www.youtube.com/watch?v=z6hQqgvGI4Y&t=106s) - Covers all of the fundamentals of the Vue.js 2.0 JavaScript framework. 
+* [**Tutorial** Vue.js 2.0 in 60 Minutes](https://www.youtube.com/watch?v=z6hQqgvGI4Y&t=106s) - Covers all of the fundamentals of the Vue.js 2.0 JavaScript framework. 
 
 ### Bulma
 * [Bulma](https://bulma.io)- Modern CSS Framework
 
 * [Bulma Basic Elements](http://yingyingzhang.com/bulma-cheat-sheet/assets/bulma-cheat-sheet-7-2-2018.pdf) - Most available Bulma classes and modifiers.
 
-* [Bulma CSS Framework Crash Course](https://www.youtube.com/watch?v=IiPQYQT2-wg) - A crash course and resource guide with most of the elements that are available including the navigation, typography, boxes, grid system, forms, tables , etc.
+* [**Tutorial** Bulma CSS Framework Crash Course](https://www.youtube.com/watch?v=IiPQYQT2-wg) - A crash course and resource guide with most of the elements that are available including the navigation, typography, boxes, grid system, forms, tables , etc.
 
 ### Heroku
 * [Heroku](https://www.heroku.com/) - Cloud Application Platform 
